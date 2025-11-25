@@ -7,7 +7,8 @@ Built with **Python**, **Streamlit**, and **Local LLMs (Llama 3)**, this applica
 ---
 
 ## 📸 Screenshots
-*(Add a screenshot of your app here later)*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/79348c45-367c-4577-9f9c-1d21d8ff834d" />
+
 
 ---
 
